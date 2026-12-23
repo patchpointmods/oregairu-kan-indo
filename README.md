@@ -28,11 +28,12 @@ Screenshot:
 <img src="https://patchpoint.pages.dev/assets/oregairu-shot-4.webp" width="24%" alt="Screenshot">
 </p>
 
-## Yang perlu disiapkan
-
-- Wajib update v1.0.1. Versi lain nggak didukung.
-- Backup save dulu sebelum pasang.
-- Isinya file mod saja, siapkan file game sendiri ya.
+> [!IMPORTANT]
+> **Yang perlu disiapkan**
+>
+> - 📌 Wajib update v1.0.1. Versi lain nggak didukung.
+> - 💾 Backup save dulu sebelum pasang.
+> - 🎮 Isinya file mod saja, siapkan file game sendiri ya.
 
 ## Isinya
 
